@@ -1,0 +1,144 @@
+python3 boto3_bedrock_top_P.py 
+Enter your prompt: Tell me one paragraph about Badminton
+======================================================================
+PROMPT: Tell me one paragraph about Badminton
+Total test cases: 10
+======================================================================
+
+[Test 1/10] Very low temperature (0.1) — highly deterministic
+  temperature = 0.1
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or synthetic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport originated in British India in the 19th century and takes its name from Badminton House in Gloucestershire, England, where the Duke of Beaufort introduced it to guests. Badminton became an Olympic sport in 1992 and is particularly popular in Asian countries like China, Indonesia, and Malaysia, which have produced many of the world's top players.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 159
+    Total tokens  : 186
+    Latency (ms)  : 4247
+    Stop reason   : end_turn
+======================================================================
+
+[Test 2/10] Low temperature (0.3) — focused & consistent
+  temperature = 0.3
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or plastic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport originated in British India in the 19th century and takes its name from Badminton House in Gloucestershire, England, where the Duke of Beaufort introduced it to guests. It became an Olympic sport in 1992 and is particularly popular in Asian countries like China, Indonesia, and Malaysia, which have dominated international competition.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 151
+    Total tokens  : 178
+    Latency (ms)  : 4046
+    Stop reason   : end_turn
+======================================================================
+
+[Test 3/10] Mid temperature (0.5) — balanced
+  temperature = 0.5
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) who take positions on opposite halves of a rectangular court divided by a net. Players score points by striking a shuttlecock (also called a "birdie") with their racquet so that it passes over the net and lands in their opponents' half of the court. The shuttlecock, made of feathers or synthetic materials attached to a cork base, has unique aerodynamic properties that make it decelerate rapidly. Originating from ancient games played in Europe and Asia, modern badminton developed in British India during the 19th century and became an Olympic sport in 1992. It is particularly popular in Asian countries like China, Indonesia, and Malaysia, and is known for being one of the fastest racquet sports, with shuttlecock speeds exceeding 300 mph in professional play.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 194
+    Total tokens  : 221
+    Latency (ms)  : 5662
+    Stop reason   : end_turn
+======================================================================
+
+[Test 4/10] High temperature (0.9) — creative & varied
+  temperature = 0.9
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) who take positions on opposite halves of a rectangular court divided by a net. Players score points by striking a shuttlecock (also called a "birdie") with their racquet so that it passes over the net and lands in their opponents' half of the court. The shuttlecock, made of feathers or synthetic materials attached to a cork base, has unique aerodynamic properties that make it decelerate rapidly. Badminton is one of the fastest racquet sports, with shuttlecock speeds reaching over 300 mph in professional play. It became an Olympic sport in 1992 and is particularly popular in Asian countries like China, Indonesia, and Malaysia.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 168
+    Total tokens  : 195
+    Latency (ms)  : 4571
+    Stop reason   : end_turn
+======================================================================
+
+[Test 5/10] Max temperature (1.0) — most random
+  temperature = 1.0
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) who take positions on opposite halves of a rectangular court divided by a net. Players score points by striking a shuttlecock (also called a "birdie") with their racquet so that it passes over the net and lands in their opponents' half of the court. The shuttlecock is a feathered or plastic projectile that flies differently from balls used in other sports, creating unique gameplay dynamics. Originating from ancient games played in Europe and Asia, modern badminton was developed in British India in the 19th century and is now popular worldwide, particularly in Asian countries like China, Indonesia, and Malaysia. It became an official Olympic sport in 1992 and is known for requiring quick reflexes, agility, and precise technique.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 183
+    Total tokens  : 210
+    Latency (ms)  : 5631
+    Stop reason   : end_turn
+======================================================================
+
+[Test 6/10] Very low top_p (0.1) — ultra conservative sampling
+  topP = 0.1
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or synthetic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport demands quick reflexes, agility, speed, and precise technique, with shuttlecocks reaching speeds over 300 mph in professional play. Originating from ancient games played in Europe and Asia, modern badminton was developed in British India during the 19th century and has since become one of the most popular sports worldwide, particularly in Asian countries like China, Indonesia, and Malaysia, and has been an Olympic sport since 1992.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 173
+    Total tokens  : 200
+    Latency (ms)  : 5347
+    Stop reason   : end_turn
+======================================================================
+
+[Test 7/10] Low top_p (0.3) — conservative sampling
+  topP = 0.3
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or synthetic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport originated in British India in the 19th century and takes its name from Badminton House in Gloucestershire, England, where the Duke of Beaufort introduced it to guests. It became an Olympic sport in 1992 and is particularly popular in Asian countries like China, Indonesia, and Malaysia, which have dominated international competitions.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 151
+    Total tokens  : 178
+    Latency (ms)  : 4588
+    Stop reason   : end_turn
+======================================================================
+
+[Test 8/10] Mid top_p (0.5) — moderate sampling
+  topP = 0.5
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or synthetic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport originated in British India in the 19th century and is now particularly popular in Asian countries like China, Indonesia, and Malaysia. Badminton became an Olympic sport in 1992 and is known for being the fastest racquet sport in the world, with shuttlecock speeds exceeding 300 mph during professional play.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 149
+    Total tokens  : 176
+    Latency (ms)  : 4851
+    Stop reason   : end_turn
+======================================================================
+
+[Test 9/10] High top_p (0.8) — diverse sampling
+  topP = 0.8
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) on a rectangular court divided by a net. Players score points by striking a shuttlecock—a feathered or synthetic projectile—with their racquets so that it passes over the net and lands in their opponents' half of the court. The sport demands quick reflexes, agility, speed, and precise technique, with shuttlecocks reaching speeds over 300 mph in professional play. Originating from ancient games played in Europe and Asia, modern badminton was developed in British India during the 19th century and has since become one of the most popular sports worldwide, particularly in Asian countries like China, Indonesia, and Malaysia. It became an official Olympic sport in 1992.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 173
+    Total tokens  : 200
+    Latency (ms)  : 4856
+    Stop reason   : end_turn
+======================================================================
+
+[Test 10/10] Max top_p (0.99) — most diverse sampling
+  topP = 0.99
+----------------------------------------------------------------------
+  Response      : Badminton is a racquet sport played by either two opposing players (singles) or two opposing pairs (doubles) who take positions on opposite halves of a rectangular court divided by a net. Players score points by striking a shuttlecock (also called a "birdie") with their racquet so that it passes over the net and lands in their opponents' half of the court. The shuttlecock, made of feathers or synthetic materials attached to a cork base, has unique aerodynamic properties that make it decelerate rapidly. Originating from ancient games played in Europe and Asia, modern badminton was developed in British India during the 19th century and has since become an Olympic sport, with particular popularity in Asian countries like China, Indonesia, and South Korea.
+
+  Token usage:
+    Input tokens  : 27
+    Output tokens : 165
+    Total tokens  : 192
+    Latency (ms)  : 4859
+    Stop reason   : end_turn
+======================================================================
+
+======================================================================
+  GRAND TOTAL ACROSS ALL 10 TESTS
+======================================================================
+  Total input tokens  : 270
+  Total output tokens : 1666
+  Total tokens used   : 1936
+======================================================================
